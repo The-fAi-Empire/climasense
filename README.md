@@ -1,6 +1,6 @@
-# ClimateSense
+# ClimaSense
 
-ClimateSense is a web-based application designed to analyze historical and real-time climate data, offering visual insights into temperature trends, CO₂ emissions, and precipitation changes. The platform provides interactive dashboards and predictive models to support data-driven climate policies and awareness initiatives.
+ClimaSense is a web-based application designed to analyze historical and real-time climate data, offering visual insights into temperature trends, CO₂ emissions, and precipitation changes. The platform provides interactive dashboards and predictive models to support data-driven climate policies and awareness initiatives.
 
 ## Features
 
